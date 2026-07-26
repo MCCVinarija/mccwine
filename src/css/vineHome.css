@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background: #f8fafc;
+  overflow-x: hidden;
+}
+
+/* Main carousel container */
+.vine-home-carousel {
+  padding: 60px 20px 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  overflow: visible;
+}
+
+/* Carousel container specific styles */
+.carousel-container {
+  overflow: visible !important;
+  padding: 20px 0;
+}
+
+/* Ensure carousel items don't get cut off */
+.react-multi-carousel-track {
+  padding: 10px 0;
+}
+
+/* Carousel navigation arrows */
+.react-multiple-carousel__arrow {
+  min-width: 40px !important;
+  width: 40px !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 2px solid #e2e8f0 !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  opacity: 0.8 !important;
+}
+
+.react-multiple-carousel__arrow:hover {
+  background: #9b0038 !important;
+  border-color: #9b0038 !important;
+  opacity: 1 !important;
+  transform: scale(1.05) !important;
+  box-shadow: 0 6px 20px rgba(155, 0, 56, 0.25) !important;
+}
+
+.react-multiple-carousel__arrow:before {
+  font-size: 16px !important;
+  color: #64748b !important;
+  font-weight: bold !important;
+}
+
+.react-multiple-carousel__arrow:hover:before {
+  color: white !important;
+}
+
+/* Wine card link styling */
+.wine-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.wine-card-link:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Wine card styles */
+.wine-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  margin: 0 8px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #f1f5f9;
+  cursor: pointer;
+}
+
+.wine-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.06);
+  border-color: #9b0038;
+}
+
+/* Wine card image container */
+.wine-card-image {
+  padding: 28px 20px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fefefe 0%, #f8fafc 100%);
+  border-bottom: 1px solid #f1f5f9;
+  min-height: 240px;
+}
+
+.wine-card-image img {
+  max-width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.wine-card:hover .wine-card-image img {
+  transform: scale(1.05);
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.15));
+}
+
+/* Wine card content */
+.wine-card-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.wine-card-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+  line-height: 1.3;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.wine-card-content p {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+  flex: 1;
+  display: -webkit-box;
+  line-clamp: 3;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .vine-home-carousel {
+    padding: 40px 16px;
+  }
+
+  .wine-card {
+    margin: 0 6px;
+  }
+
+  .wine-card-image {
+    padding: 20px 16px 12px;
+    min-height: 160px;
+  }
+
+  .wine-card-image img {
+    max-height: 140px;
+  }
+
+  .wine-card-content {
+    padding: 16px;
+  }
+
+  .wine-card-content h3 {
+    font-size: 16px;
+  }
+
+  .wine-card-content p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vine-home-carousel {
+    padding: 36px 14px 68px;
+  }
+
+  .wine-card {
+    margin: 0 auto 22px;
+    max-width: 460px;
+    width: calc(100vw - 24px);
+    border-radius: 20px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .wine-card-image {
+    padding: 26px 18px 14px;
+    min-height: 210px;
+  }
+
+  .wine-card-image img {
+    max-height: 180px;
+  }
+
+  .wine-card-content {
+    padding: 18px 16px 20px;
+  }
+
+  .wine-card-content h3 {
+    font-size: 17px;
+  }
+
+  .wine-card-content p {
+    font-size: 13px;
+    line-clamp: 3;
+    -webkit-line-clamp: 3;
+    display: -webkit-box;
+  }
+}
+
+@media (max-width: 480px) {
+  .vine-home-carousel {
+    padding: 24px 10px 62px;
+  }
+
+  .wine-card {
+    margin: 0 auto 24px;
+    max-width: 100%;
+    width: calc(100vw - 20px);
+    border-radius: 22px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+  }
+
+  .wine-card-image {
+    padding: 26px 16px 14px;
+    min-height: 220px;
+  }
+
+  .wine-card-image img {
+    max-height: 190px;
+  }
+
+  .wine-card-content {
+    padding: 20px 18px 22px;
+    gap: 12px;
+  }
+
+  .wine-card-content h3 {
+    font-size: 18px;
+  }
+
+  .wine-card-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    line-clamp: 3;
+    -webkit-line-clamp: 3;
+    display: -webkit-box;
+    padding: 0;
+  }
+
+  .react-multi-carousel-item {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+/* Carousel item spacing */
+.react-multi-carousel-item {
+  margin-right: 0;
+}
+
+/* Custom carousel item padding */
+.carousel-item-padding-40-px {
+  padding: 0 10px;
+}
+
+/* Ensure carousel doesn't overflow */
+.react-multi-carousel-list {
+  overflow: visible !important;
+}
+
+/* Custom dot list styling */
+.custom-dot-list-style {
+  display: flex !important;
+  justify-content: center !important;
+  margin-top: 20px !important;
+}
+
+.custom-dot-list-style button {
+  border: none !important;
+  background: #e2e8f0 !important;
+  width: 12px !important;
+  height: 12px !important;
+  border-radius: 50% !important;
+  margin: 0 4px !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+}
+
+.custom-dot-list-style .react-multi-carousel-dot--active button {
+  background: #9b0038 !important;
+  transform: scale(1.2) !important;
+}

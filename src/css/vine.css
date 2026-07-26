@@ -1,0 +1,206 @@
+@import url('https://fonts.cdnfonts.com/css/fsalbert');
+
+* {
+  box-sizing: border-box;
+}
+
+.bodyVines {
+  margin-top: 40px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url("/public/img/vina/wineBack.png");
+  background-color: rgba(255, 255, 255, 0.5) ;
+  background-size:auto;
+  background-position: center;
+  overflow-x: hidden;
+  padding: 0 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 1200px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+  transition: all 0.3s;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 400px;
+  cursor: default;
+}
+
+.card:hover {
+  border-color: #9b0038;
+  box-shadow: 0 3px 10px rgba(155, 0, 56, 0.15);
+  cursor: default;
+}
+
+.photo,
+.photoRight {
+  width: 100%;
+  height: auto;
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo img,
+.photoRight img {
+  max-width: 100%;
+  height: auto;
+  max-height: 350px;
+}
+
+.description,
+.descriptionRight {
+  width: 100%;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  color: #515151;
+  font-weight: 300;
+  padding-top: 15px;
+  margin: 0;
+  font-size: 30px;
+  font-family: 'fsalbert',sans-serif;
+}
+
+h2 {
+  color: #515151;
+  margin: 0;
+  text-transform: none;
+  font-weight: 700;
+  font-size: 30px;
+  font-family: 'fsalbert',sans-serif;
+
+}
+
+h4 {
+  margin: 0;
+  color: #7B0323;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: italic;
+  font-family: 'fsalbert',sans-serif;
+}
+
+p {
+  font-size: 18px;
+  line-height: 20px;
+  color: #727272;
+  padding: 20px 0;
+  margin: 0;
+  font-weight: 400;
+  width: 90%; 
+}
+.pRight {
+  font-size: 18px;
+  line-height: 20px;
+  color: #727272;
+  padding: 20px 0;
+  margin: 0;
+  font-weight: 400;
+  width: 100%;
+}
+
+button {
+  outline: 0;
+  border: 0;
+  background: none;
+  border: 1px solid #d9d9d9;
+  padding: 8px 0px;
+  margin-top: auto;
+  color: #515151;
+  text-transform: uppercase;
+  width: 150px;
+  font-family: inherit;
+  margin-right: 15px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  
+}
+
+button:hover {
+  background: darken(white, 2%);
+  border: 1px solid #aedaa6;
+  color: #aedaa6;
+  cursor: pointer;
+}
+
+
+@media (min-width: 768px) {
+  .card {
+    flex-direction: row;
+    min-height: 400px;
+  }
+
+  /* Odd cards: photo left, text right */
+  .card:nth-child(odd) {
+    flex-direction: row;
+  }
+
+  .card:nth-child(odd) .photo,
+  .card:nth-child(odd) .photoRight {
+    width: 45%;
+    height: 100%;
+    padding: 0;
+  }
+
+  .card:nth-child(odd) .photo img,
+  .card:nth-child(odd) .photoRight img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .card:nth-child(odd) .description,
+  .card:nth-child(odd) .descriptionRight {
+    width: 55%;
+    text-align: left;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* Even cards: text left, photo right */
+  .card:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  .card:nth-child(even) .photo,
+  .card:nth-child(even) .photoRight {
+    width: 45%;
+    height: 100%;
+    padding: 0;
+  }
+
+  .card:nth-child(even) .photo img,
+  .card:nth-child(even) .photoRight img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .card:nth-child(even) .description,
+  .card:nth-child(even) .descriptionRight {
+    width: 55%;
+    text-align: right;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  button {
+    margin-top: 20px;
+  }
+}
